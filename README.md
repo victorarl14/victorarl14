@@ -164,7 +164,9 @@ Trabajo en todo el ciclo de implementación —levantamiento de requerimientos, 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,react,fastapi,postgres,docker,nginx,linux,git,github,vite,tailwind&theme=dark" alt="Tech Stack" />
+<img src="./assets/icon-odoo.svg" height="48" alt="Odoo" />&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=py,ts,js,react,fastapi,django,vite,tailwind,postgres,mysql,mongodb&theme=dark" height="48" alt="Core Stack" />
+
+<img src="https://skillicons.dev/icons?i=dart,flutter,firebase,docker,nginx,linux,bash,git,github,postman,vercel&theme=dark" height="48" alt="Mobile, Infra &amp; Tools" />
 
 </div>
 
@@ -177,17 +179,17 @@ Trabajo en todo el ciclo de implementación —levantamiento de requerimientos, 
 **Odoo & ERP**
 `Odoo (17 / 19 / 20+)` `Python` `ORM` `OWL / JavaScript` `QWeb` `POS` `Odoo.sh` `Migraciones de versión`
 
-**Full-Stack**
-`React 18 / 19` `TypeScript` `FastAPI` `SQLAlchemy` `Tailwind CSS` `Vite` `REST APIs` `JWT`
+**Full-Stack & Móvil**
+`React 18 / 19` `TypeScript` `FastAPI` `Django` `SQLAlchemy` `Tailwind CSS` `Vite` `Dart` `Flutter` `REST APIs` `JWT`
 
 **IA Aplicada**
 `Anthropic Claude API` `Claude Code` `Agentes Text-to-SQL` `Google Gemini` `Ollama` `Workflows de desarrollo`
 
-**Datos & Infraestructura**
-`PostgreSQL` `Docker` `Docker Compose` `Nginx` `DigitalOcean` `Linux` `Git`
+**Datos, Infraestructura & Herramientas**
+`PostgreSQL` `MySQL` `MongoDB` `Firebase` `Docker` `Docker Compose` `Nginx` `DigitalOcean` `Vercel` `Linux` `Bash` `Git` `Postman`
 
 **También he trabajado con**
-`PHP / Laravel` `Django` `Dart / Flutter` `C++` `MySQL` `MongoDB` `Firebase`
+`PHP / Laravel` `C++`
 
 </details>
 
