@@ -1,0 +1,149 @@
+<svg viewBox="0 0 1500 500" xmlns="http://www.w3.org/2000/svg" width="1500" height="500" role="img" aria-label="Victor Rojas — Development Team Lead, Odoo &amp; Full-Stack">
+  <defs>
+    <!-- Subtle dark grid -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1c2026" stroke-width="0.7"/>
+    </pattern>
+
+    <!-- Warm ambient radial glow (amber) -->
+    <radialGradient id="amberGlow" cx="84%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#d2824a" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#d2824a" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0b0c0e" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Vertical accent bar gradient -->
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d2824a" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#d2824a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#d2824a" stop-opacity="0.08"/>
+    </linearGradient>
+
+    <!-- Divider line gradient -->
+    <linearGradient id="dividerLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d2824a" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#23272e" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft glow filter for highlight nodes -->
+    <filter id="glow" x="-250%" y="-250%" width="600%" height="600%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Rounded outer clip -->
+    <clipPath id="rounded">
+      <rect width="1500" height="500" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <!-- Base dark graphite surface -->
+    <rect width="1500" height="500" fill="#0b0c0e"/>
+
+    <!-- Grid overlay -->
+    <rect width="1500" height="500" fill="url(#grid)" opacity="0.55"/>
+
+    <!-- Ambient warm glow -->
+    <rect width="1500" height="500" fill="url(#amberGlow)"/>
+
+    <!-- Subtle outer border -->
+    <rect x="0.75" y="0.75" width="1498.5" height="498.5" rx="15.5" fill="none" stroke="#23272e" stroke-width="1.5"/>
+
+    <!-- Top-left technical lines -->
+    <rect x="0" y="58" width="165" height="2.5" fill="#d2824a" opacity="0.75"/>
+    <rect x="0" y="66" width="105" height="1" fill="#d2824a" opacity="0.35"/>
+
+    <!-- Concentric arcs top-right -->
+    <circle cx="1335" cy="-30" r="210" fill="none" stroke="#23272e" stroke-width="0.9"/>
+    <circle cx="1335" cy="-30" r="290" fill="none" stroke="#333942" stroke-width="1" opacity="0.7"/>
+    <circle cx="1335" cy="-30" r="360" fill="none" stroke="#d2824a" stroke-width="1" opacity="0.18"/>
+
+    <!-- Accent dot cluster top-right -->
+    <circle cx="1195" cy="78" r="3.5" fill="#d2824a" opacity="0.95" filter="url(#glow)"/>
+    <circle cx="1218" cy="62" r="2.2" fill="#e2a576" opacity="0.75"/>
+    <circle cx="1238" cy="88" r="1.8" fill="#5fbf86" opacity="0.65"/>
+    <circle cx="1176" cy="98" r="1.4" fill="#9ba3af" opacity="0.45"/>
+
+    <!-- Bottom-left geometric fold -->
+    <polygon points="0,500 135,500 0,365" fill="#131519" opacity="0.95"/>
+    <line x1="0" y1="365" x2="135" y2="500" stroke="#d2824a" stroke-width="1" opacity="0.45"/>
+
+    <!-- Architecture / AI node graph on right side -->
+    <g opacity="0.32">
+      <line x1="1085" y1="315" x2="1155" y2="245" stroke="#d2824a" stroke-width="0.9"/>
+      <line x1="1155" y1="245" x2="1245" y2="285" stroke="#d2824a" stroke-width="0.9"/>
+      <line x1="1245" y1="285" x2="1180" y2="360" stroke="#9ba3af" stroke-width="0.8"/>
+      <line x1="1085" y1="315" x2="1180" y2="360" stroke="#9ba3af" stroke-width="0.8"/>
+      <line x1="1245" y1="285" x2="1310" y2="200" stroke="#d2824a" stroke-width="0.9"/>
+      <line x1="1310" y1="200" x2="1370" y2="315" stroke="#9ba3af" stroke-width="0.8"/>
+      <line x1="1370" y1="315" x2="1430" y2="242" stroke="#5fbf86" stroke-width="0.9"/>
+      <line x1="1245" y1="285" x2="1370" y2="315" stroke="#333942" stroke-width="0.8"/>
+
+      <circle cx="1085" cy="315" r="17" fill="#0b0c0e" stroke="#d2824a" stroke-width="1.1"/>
+      <circle cx="1155" cy="245" r="13" fill="#0b0c0e" stroke="#d2824a" stroke-width="1.1"/>
+      <circle cx="1245" cy="285" r="23" fill="#0b0c0e" stroke="#d2824a" stroke-width="1.3"/>
+      <circle cx="1245" cy="285" r="5" fill="#d2824a" opacity="0.9"/>
+      <circle cx="1180" cy="360" r="11" fill="#0b0c0e" stroke="#9ba3af" stroke-width="1"/>
+      <circle cx="1310" cy="200" r="10" fill="#0b0c0e" stroke="#d2824a" stroke-width="1"/>
+      <circle cx="1370" cy="315" r="15" fill="#0b0c0e" stroke="#9ba3af" stroke-width="1"/>
+      <circle cx="1430" cy="242" r="8" fill="#0b0c0e" stroke="#5fbf86" stroke-width="1.1"/>
+    </g>
+
+    <!-- Vertical left accent bar -->
+    <rect x="98" y="112" width="4" height="236" rx="2" fill="url(#accentBar)"/>
+
+    <!-- Main Name -->
+    <text x="134" y="192" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="74" fill="#e7e9ec" letter-spacing="-1.5">Victor Rojas</text>
+
+    <!-- Role subtitle -->
+    <text x="136" y="242" font-family="'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace" font-weight="500" font-size="19" fill="#d2824a" letter-spacing="2.2">DEVELOPMENT TEAM LEAD · ODOO &amp; FULL-STACK</text>
+
+    <!-- Divider dot + gradient rule -->
+    <circle cx="137" cy="274" r="3.5" fill="#d2824a"/>
+    <rect x="148" y="273.25" width="480" height="1.5" fill="url(#dividerLine)"/>
+
+    <!-- Tag pills -->
+    <!-- Odoo ERP -->
+    <rect x="134" y="298" width="126" height="32" rx="8" fill="#1a131a" stroke="#875A7B" stroke-width="1"/>
+    <text x="197" y="319" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13" fill="#cda4c2" text-anchor="middle">Odoo ERP</text>
+
+    <!-- Full-Stack -->
+    <rect x="272" y="298" width="134" height="32" rx="8" fill="#1b1410" stroke="#d2824a" stroke-width="1"/>
+    <text x="339" y="319" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13" fill="#e2a576" text-anchor="middle">Full-Stack</text>
+
+    <!-- Applied AI -->
+    <rect x="418" y="298" width="134" height="32" rx="8" fill="#0f1a14" stroke="#3b7a57" stroke-width="1"/>
+    <text x="485" y="319" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13" fill="#5fbf86" text-anchor="middle">Applied AI</text>
+
+    <!-- Open to Remote UTC-4 -->
+    <rect x="564" y="298" width="228" height="32" rx="8" fill="#131519" stroke="#333942" stroke-width="1"/>
+    <circle cx="584" cy="314" r="3.5" fill="#5fbf86"/>
+    <text x="686" y="319" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13" fill="#9ba3af" text-anchor="middle">Open to Remote · UTC-4</text>
+
+    <!-- Quote -->
+    <text x="134" y="384" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="16" fill="#9ba3af" font-style="italic">"Del requerimiento a producción, donde cada céntimo y cada línea importan."</text>
+
+    <!-- Bottom horizontal subtle line -->
+    <line x1="134" y1="414" x2="760" y2="414" stroke="#23272e" stroke-width="1"/>
+    <line x1="134" y1="414" x2="310" y2="414" stroke="#d2824a" stroke-width="1.2" opacity="0.65"/>
+
+    <!-- Bottom-left links -->
+    <text x="134" y="442" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13" fill="#6b727d">victor-rojas.vercel.app</text>
+    <text x="134" y="463" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="13" fill="#6b727d">github.com/victorarl14  ·  linkedin.com/in/victorarojaslira</text>
+
+    <!-- Bottom-right metadata -->
+    <text x="1456" y="444" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="12" fill="#9ba3af" text-anchor="end">40+ Odoo projects · 15+ migrations</text>
+    <text x="1456" y="464" font-family="'Cascadia Code', Consolas, ui-monospace, monospace" font-size="12" fill="#6b727d" text-anchor="end">Odoo · React · FastAPI · PostgreSQL · LLMs</text>
+
+    <!-- Corner brackets -->
+    <rect x="0" y="0" width="6" height="72" fill="#d2824a" opacity="0.9"/>
+    <rect x="0" y="0" width="72" height="6" fill="#d2824a" opacity="0.9"/>
+
+    <rect x="1494" y="428" width="6" height="72" fill="#333942" opacity="0.8"/>
+    <rect x="1428" y="494" width="72" height="6" fill="#333942" opacity="0.8"/>
+  </g>
+</svg>
